@@ -1,0 +1,18 @@
+/build/
+/.vs/
+/.vscode/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+/SandboxEditor.ini
+
+# Local captures and temporary files.
+__pycache__/
+*.rdc
+~$*
+
+# Historical scene backup and standalone comparison captures.
+/backups/
+/new.png
+/old.png

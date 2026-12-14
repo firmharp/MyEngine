@@ -1,0 +1,28 @@
+# Diffuse textures for the original MyEngine forest
+newmtl bark
+Kd 1 1 1
+map_Kd bark.png
+
+newmtl needles
+Kd 1 1 1
+map_Kd needles.png
+
+newmtl spruce
+Kd 1 1 1
+map_Kd spruce.png
+
+newmtl understory
+Kd 1 1 1
+map_Kd understory.png
+
+newmtl floor
+Kd 1 1 1
+map_Kd floor.png
+
+newmtl trail
+Kd 1 1 1
+map_Kd trail.png
+
+newmtl stone
+Kd 1 1 1
+map_Kd stone.png

@@ -1,0 +1,111 @@
+{
+  "asset": {"version":"2.0","generator":"MyEngine humanoid authoring tool"},
+  "scene": 0,
+  "scenes": [
+    {"nodes":[0]}
+  ],
+  "nodes": [
+    {"name":"PlayerRoot","children":[1,17]},
+    {"name":"Hips","translation":[0,0.91,0],"children":[2,8,14]},
+    {"name":"Spine","translation":[0,0.16000000000000003,0],"children":[3]},
+    {"name":"Chest","translation":[0,0.25,0],"children":[4,5,11]},
+    {"name":"Head","translation":[0,0.16999999999999993,0]},
+    {"name":"LeftUpperArm","translation":[0.22,0.06499999999999995,0],"children":[6]},
+    {"name":"LeftForearm","translation":[0.07799999999999999,-0.2490000000000001,0.008],"children":[7]},
+    {"name":"LeftHand","translation":[0.02200000000000002,-0.20999999999999985,-0.026]},
+    {"name":"LeftThigh","translation":[0.104,0,0],"children":[9]},
+    {"name":"LeftShin","translation":[0.0040000000000000036,-0.41500000000000004,-0.012],"children":[10]},
+    {"name":"LeftFoot","translation":[0.0010000000000000009,-0.387,0.027]},
+    {"name":"RightUpperArm","translation":[-0.22,0.06499999999999995,0],"children":[12]},
+    {"name":"RightForearm","translation":[-0.07799999999999999,-0.2490000000000001,0.008],"children":[13]},
+    {"name":"RightHand","translation":[-0.02200000000000002,-0.20999999999999985,-0.026]},
+    {"name":"RightThigh","translation":[-0.104,0,0],"children":[15]},
+    {"name":"RightShin","translation":[-0.0040000000000000036,-0.41500000000000004,-0.012],"children":[16]},
+    {"name":"RightFoot","translation":[-0.0010000000000000009,-0.387,0.027]},
+    {"name":"PlayerMesh","mesh":0,"skin":0}
+  ],
+  "meshes": [
+    {"name":"Humanoid","primitives":[{"attributes":{"POSITION":0,"TEXCOORD_0":1,"JOINTS_0":2,"WEIGHTS_0":3},"indices":4,"material":0}]}
+  ],
+  "skins": [
+    {"joints":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],"inverseBindMatrices":5}
+  ],
+  "animations": [
+    {"name":"Idle","samplers":[{"input":6,"output":7,"interpolation":"LINEAR"},{"input":6,"output":8,"interpolation":"LINEAR"},{"input":6,"output":9,"interpolation":"LINEAR"},{"input":6,"output":10,"interpolation":"LINEAR"},{"input":6,"output":11,"interpolation":"LINEAR"},{"input":6,"output":12,"interpolation":"LINEAR"}],"channels":[{"sampler":0,"target":{"node":3,"path":"rotation"}},{"sampler":1,"target":{"node":4,"path":"rotation"}},{"sampler":2,"target":{"node":5,"path":"rotation"}},{"sampler":3,"target":{"node":6,"path":"rotation"}},{"sampler":4,"target":{"node":11,"path":"rotation"}},{"sampler":5,"target":{"node":12,"path":"rotation"}}]},
+    {"name":"Walk","samplers":[{"input":13,"output":14,"interpolation":"LINEAR"},{"input":13,"output":15,"interpolation":"LINEAR"},{"input":13,"output":16,"interpolation":"LINEAR"},{"input":13,"output":17,"interpolation":"LINEAR"},{"input":13,"output":18,"interpolation":"LINEAR"},{"input":13,"output":19,"interpolation":"LINEAR"},{"input":13,"output":20,"interpolation":"LINEAR"},{"input":13,"output":21,"interpolation":"LINEAR"},{"input":13,"output":22,"interpolation":"LINEAR"},{"input":13,"output":23,"interpolation":"LINEAR"},{"input":13,"output":24,"interpolation":"LINEAR"},{"input":13,"output":25,"interpolation":"LINEAR"},{"input":13,"output":26,"interpolation":"LINEAR"},{"input":13,"output":27,"interpolation":"LINEAR"},{"input":13,"output":28,"interpolation":"LINEAR"}],"channels":[{"sampler":0,"target":{"node":1,"path":"translation"}},{"sampler":1,"target":{"node":1,"path":"rotation"}},{"sampler":2,"target":{"node":2,"path":"rotation"}},{"sampler":3,"target":{"node":3,"path":"rotation"}},{"sampler":4,"target":{"node":4,"path":"rotation"}},{"sampler":5,"target":{"node":5,"path":"rotation"}},{"sampler":6,"target":{"node":6,"path":"rotation"}},{"sampler":7,"target":{"node":8,"path":"rotation"}},{"sampler":8,"target":{"node":9,"path":"rotation"}},{"sampler":9,"target":{"node":10,"path":"rotation"}},{"sampler":10,"target":{"node":11,"path":"rotation"}},{"sampler":11,"target":{"node":12,"path":"rotation"}},{"sampler":12,"target":{"node":14,"path":"rotation"}},{"sampler":13,"target":{"node":15,"path":"rotation"}},{"sampler":14,"target":{"node":16,"path":"rotation"}}]}
+  ],
+  "materials": [
+    {"name":"Player palette","pbrMetallicRoughness":{"baseColorTexture":{"index":0},"metallicFactor":0}}
+  ],
+  "textures": [
+    {"source":0}
+  ],
+  "images": [
+    {"uri":"player-palette.png"}
+  ],
+  "buffers": [
+    {"uri":"player.bin","byteLength":134044}
+  ],
+  "bufferViews": [
+    {"buffer":0,"byteOffset":0,"byteLength":27960,"target":34962},
+    {"buffer":0,"byteOffset":27960,"byteLength":18640,"target":34962},
+    {"buffer":0,"byteOffset":46600,"byteLength":18640,"target":34962},
+    {"buffer":0,"byteOffset":65240,"byteLength":37280,"target":34962},
+    {"buffer":0,"byteOffset":102520,"byteLength":24720,"target":34963},
+    {"buffer":0,"byteOffset":127240,"byteLength":1024},
+    {"buffer":0,"byteOffset":128264,"byteLength":68},
+    {"buffer":0,"byteOffset":128332,"byteLength":272},
+    {"buffer":0,"byteOffset":128604,"byteLength":272},
+    {"buffer":0,"byteOffset":128876,"byteLength":272},
+    {"buffer":0,"byteOffset":129148,"byteLength":272},
+    {"buffer":0,"byteOffset":129420,"byteLength":272},
+    {"buffer":0,"byteOffset":129692,"byteLength":272},
+    {"buffer":0,"byteOffset":129964,"byteLength":68},
+    {"buffer":0,"byteOffset":130032,"byteLength":204},
+    {"buffer":0,"byteOffset":130236,"byteLength":272},
+    {"buffer":0,"byteOffset":130508,"byteLength":272},
+    {"buffer":0,"byteOffset":130780,"byteLength":272},
+    {"buffer":0,"byteOffset":131052,"byteLength":272},
+    {"buffer":0,"byteOffset":131324,"byteLength":272},
+    {"buffer":0,"byteOffset":131596,"byteLength":272},
+    {"buffer":0,"byteOffset":131868,"byteLength":272},
+    {"buffer":0,"byteOffset":132140,"byteLength":272},
+    {"buffer":0,"byteOffset":132412,"byteLength":272},
+    {"buffer":0,"byteOffset":132684,"byteLength":272},
+    {"buffer":0,"byteOffset":132956,"byteLength":272},
+    {"buffer":0,"byteOffset":133228,"byteLength":272},
+    {"buffer":0,"byteOffset":133500,"byteLength":272},
+    {"buffer":0,"byteOffset":133772,"byteLength":272}
+  ],
+  "accessors": [
+    {"bufferView":0,"componentType":5126,"count":2330,"type":"VEC3","min":[-0.361,0,-0.14700000000000002],"max":[0.361,1.799958,0.15888453863587124]},
+    {"bufferView":1,"componentType":5126,"count":2330,"type":"VEC2"},
+    {"bufferView":2,"componentType":5123,"count":2330,"type":"VEC4"},
+    {"bufferView":3,"componentType":5126,"count":2330,"type":"VEC4"},
+    {"bufferView":4,"componentType":5123,"count":12360,"type":"SCALAR"},
+    {"bufferView":5,"componentType":5126,"count":16,"type":"MAT4"},
+    {"bufferView":6,"componentType":5126,"count":17,"type":"SCALAR","min":[0],"max":[2.5999999046325684]},
+    {"bufferView":7,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":8,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":9,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":10,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":11,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":12,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":13,"componentType":5126,"count":17,"type":"SCALAR","min":[0],"max":[0.8199999928474426]},
+    {"bufferView":14,"componentType":5126,"count":17,"type":"VEC3"},
+    {"bufferView":15,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":16,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":17,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":18,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":19,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":20,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":21,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":22,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":23,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":24,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":25,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":26,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":27,"componentType":5126,"count":17,"type":"VEC4"},
+    {"bufferView":28,"componentType":5126,"count":17,"type":"VEC4"}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "asset": { "version": "2.0", "generator": "MyEngine skeletal animation demo" },
+  "scene": 0,
+  "scenes": [{ "nodes": [0] }],
+  "nodes": [
+    { "name": "Demo", "children": [1, 3] },
+    { "name": "Base", "children": [2] },
+    { "name": "Tip", "translation": [0, 1, 0] },
+    { "name": "Strip", "mesh": 0, "skin": 0 }
+  ],
+  "meshes": [{ "primitives": [{
+    "attributes": { "POSITION": 0, "NORMAL": 1, "JOINTS_0": 2, "WEIGHTS_0": 3 }, "indices": 4
+  }] }],
+  "skins": [{ "joints": [1, 2], "skeleton": 1, "inverseBindMatrices": 5 }],
+  "animations": [{
+    "name": "Bend",
+    "samplers": [{ "input": 6, "output": 7, "interpolation": "LINEAR" }],
+    "channels": [{ "sampler": 0, "target": { "node": 2, "path": "rotation" } }]
+  }],
+  "accessors": [
+    { "bufferView": 0, "componentType": 5126, "count": 10, "type": "VEC3", "min": [-0.24, 0, 0], "max": [0.24, 2, 0] },
+    { "bufferView": 1, "componentType": 5126, "count": 10, "type": "VEC3" },
+    { "bufferView": 2, "componentType": 5123, "count": 10, "type": "VEC4" },
+    { "bufferView": 3, "componentType": 5126, "count": 10, "type": "VEC4" },
+    { "bufferView": 4, "componentType": 5123, "count": 24, "type": "SCALAR" },
+    { "bufferView": 5, "componentType": 5126, "count": 2, "type": "MAT4" },
+    { "bufferView": 6, "componentType": 5126, "count": 5, "type": "SCALAR", "min": [0], "max": [2.8] },
+    { "bufferView": 7, "componentType": 5126, "count": 5, "type": "VEC4" }
+  ],
+  "bufferViews": [
+    { "buffer": 0, "byteOffset": 0, "byteLength": 120, "target": 34962 },
+    { "buffer": 0, "byteOffset": 120, "byteLength": 120, "target": 34962 },
+    { "buffer": 0, "byteOffset": 240, "byteLength": 80, "target": 34962 },
+    { "buffer": 0, "byteOffset": 320, "byteLength": 160, "target": 34962 },
+    { "buffer": 0, "byteOffset": 480, "byteLength": 48, "target": 34963 },
+    { "buffer": 0, "byteOffset": 528, "byteLength": 128 },
+    { "buffer": 0, "byteOffset": 656, "byteLength": 20 },
+    { "buffer": 0, "byteOffset": 676, "byteLength": 80 }
+  ],
+  "buffers": [{
+    "byteLength": 756,
+    "uri": "data:application/octet-stream;base64,j8J1vgAAAAAAAAAAj8J1PgAAAAAAAAAAj8J1vgAAQD8AAAAAj8J1PgAAQD8AAAAAj8J1vgAAgD8AAAAAj8J1PgAAgD8AAAAAj8J1vgAAoD8AAAAAj8J1PgAAoD8AAAAAj8J1vgAAAEAAAAAAj8J1PgAAAEAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAABAAAAAAAAAAEAAAAAAAAAAQAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAQAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAQAAAAAAAAABAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAADMzcz/NzEw9AAAAAAAAAAAzM3M/zcxMPQAAAAAAAAAAAAAAPwAAAD8AAAAAAAAAAAAAAD8AAAA/AAAAAAAAAADNzEw9MzNzPwAAAAAAAAAAzcxMPTMzcz8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAABAAIAAQADAAIAAgADAAQAAwAFAAQABAAFAAYABQAHAAYABgAHAAgABwAJAAgAAACAPwAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAAAAAAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIC/AAAAAAAAgD8AAAAAMzMzPzMzsz9mZgZAMzMzQAAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAOjVEr/zs1E/AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAUGrsPiQTYz8AAAAAAAAAAAAAAAAAAIA/"
+  }]
+}
